@@ -1,0 +1,2 @@
+# Proposed seven-day content cycle
+Pacific time; not an activated schedule. 09:00 discovery story, 12:00 creature dossier, 18:00 card or gameplay reveal. Start with one or two quality posts daily within existing approval. Day 1 Bigfoot; Day 2 Mothman; Day 3 UFO reports; Day 4 ghost lore; Day 5 atlas demo; Day 6 card reveal; Day 7 community question. Use approved assets, cite factual claims, avoid repetitive posts. Prelaunch CTA: explore thesightingsproject.com. Launch CTA only after verified public availability and approval.
